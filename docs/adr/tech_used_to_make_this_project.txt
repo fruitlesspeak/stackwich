@@ -1,0 +1,9 @@
+kind because local, don't want to pay for cloud 
+OrbStack because I might run this on my older intel mac, which is poopoo specs
+IaC; terraform + kind, helm and k8s because that is what I've learned to use from work and am most comfortable with
+Git and CI; GitHub repo, GH Action for CI, GHCR for images and Argo CD because potential PoC for flux came up at work but more resources and tutorials for ArgoCD.
+Ingress-ngnix + cert-manager because usage comfortability
+Guardrails: Kyverno never used it but name was funky and its easier to learn than OPA Gatekeeper
+Secrets: maybe ESO but vault is a fucking pain bruh, so will just stick to sealed secrets teehee
+Observability: kube-prometheus-stack, pretty cookie cutter, tried and tested lots of support alr out for it.
+Interface going to start with python, but will rewrite in Go later
