@@ -1,0 +1,5 @@
+https://kind.sigs.k8s.io/docs/user/quick-start/#configuring-your-kind-cluster
+
+https://medium.com/@vaklinov81/deploy-nginx-ingress-on-kind-cluster-23b7cfb5ce66
+
+https://doc.traefik.io/traefik/getting-started/kubernetes/

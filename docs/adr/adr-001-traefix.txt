@@ -1,0 +1,5 @@
+So wanted to set up manual HTTP(S) routing into cluster and install the ingress controller manually. the k8s project said that ingress-nginx was retired in mar. 2026, so instead going to use traefix because dont want to delibereatly introduce tech debt right and because traefix is the closest drop-in replacement
+
+
+pro: active maintenance and security support
+con: eh
